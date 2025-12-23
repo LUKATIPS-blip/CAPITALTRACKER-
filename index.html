@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>itle>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello World! </1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+  </body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Capital Tracker</title>
+
+<!-- FUENTES PROFESIONALES -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --green:#00ff9d;
+  --gold:#d4af37;
+  --dark:#050505;
+  --card:#0e1a14;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+body{
+  background:radial-gradient(circle at top,#0f2a1c,#000 70%);
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* TITULOS */
+h1,h2,h3{
+  font-family:'Playfair Display',serif;
+  letter-spacing:1px;
+}
+
+/* HEADER */
+header{
+  padding:40px 20px;
+  text-align:center;
+  border-bottom:2px solid var(--gold);
+}
+
+header h1{
+  font-size:3rem;
+  color:var(--gold);
+}
+
+header p{
+  margin-top:8px;
+  color:var(--green);
+  font-weight:500;
+}
+
+/* TEXTO ESCRIBIÉNDOSE */
+.typewriter{
+  margin-top:25px;
+  font-size:1.1rem;
+  min-height:28px;
+  color:#ddd;
+}
+
+/* SECCIONES */
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2rem;
+  color:var(--gold);
+  margin-bottom:20px;
+}
+
+.section-desc{
+  text-align:center;
+  max-width:800px;
+  margin:0 auto 50px;
+  line-height:1.7;
+  color:#ccc;
+}
+
+/* CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:linear-gradient(145deg,#0f261a,#09130e);
+  border:1px solid rgba(212,175,55,.3);
+  border-radius:18px;
+  padding:30px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 0 25px rgba(0,255,157,.25);
+}
+
+.card h3{
+  color:var(--green);
+  margin-bottom:10px;
+}
+
+.card p{
+  color:#ccc;
+  line-height:1.5;
+}
+
+/* PAGOS */
+.payments{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.pay-card{
+  background:linear-gradient(145deg,#0c1d15,#050505);
+  border-radius:20px;
+  padding:30px;
+  border:1px solid rgba(212,175,55,.25);
+}
+
+.pay-card h3{
+  color:var(--gold);
+}
+
+.pay-card p{
+  margin:10px 0 20px;
+  color:#ccc;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 22px;
+  border-radius:30px;
+  background:linear-gradient(145deg,var(--green),#0bbf7a);
+  color:#000;
+  font-weight:600;
+  text-decoration:none;
+  margin:5px;
+  transition:.25s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 20px rgba(0,255,157,.5);
+}
+
+/* FOOTER */
+footer{
+  margin-top:80px;
+  padding:25px;
+  text-align:center;
+  font-size:.85rem;
+  border-top:1px solid var(--gold);
+  color:#aaa;
+}
+
+/* BRILLO CURSOR */
+.glow:hover{
+  box-shadow:0 0 18px rgba(212,175,55,.45);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Capital Tracker</h1>
+  <p>Control · Disciplina · Crecimiento</p>
+
+  <div class="typewriter" id="typewriter"></div>
+</header>
+
+<section>
+  <h2 class="section-title">Gestión de Capital con Visión Estratégica</h2>
+  <p class="section-desc">
+    Plataforma diseñada para quienes entienden que el crecimiento financiero
+    se construye con análisis, control y constancia. Aquí se mide, registra y
+    optimiza cada decisión.
+  </p>
+
+  <div class="cards">
+    <div class="card glow">
+      <h3>Seguimiento Total</h3>
+      <p>Control claro de ingresos, egresos y balance general.</p>
+    </div>
+    <div class="card glow">
+      <h3>Análisis Visual</h3>
+      <p>Gráficas limpias para entender tu rendimiento real.</p>
+    </div>
+    <div class="card glow">
+      <h3>Disciplina Financiera</h3>
+      <p>Decisiones basadas en datos, no en impulsos.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Métodos de Pago</h2>
+
+  <div class="payments">
+    <div class="pay-card glow">
+      <h3>PayPal</h3>
+      <p>Pago instantáneo y seguro.</p>
+      <a class="btn" href="https://www.paypal.com/paypalme/David57785" target="_blank">Ir a PayPal</a>
+    </div>
+
+    <div class="pay-card glow">
+      <h3>Mercado Pago</h3>
+      <p>Transferencia directa. Copia los datos y envía comprobante.</p>
+      <a class="btn" onclick="alert('Datos copiados')">Copiar datos</a>
+    </div>
+
+    <div class="pay-card glow">
+      <h3>Inbursa</h3>
+      <p>Transferencia bancaria con confirmación.</p>
+      <a class="btn" onclick="alert('Datos copiados')">Copiar datos</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Contacto</h2>
+  <p class="section-desc">Soporte directo y atención personalizada.</p>
+  <div style="text-align:center">
+    <a class="btn" href="https://t.me/vernotipster" target="_blank">Telegram</a>
+    <a class="btn" href="https://www.tiktok.com/@dav.angeles4" target="_blank">TikTok</a>
+    <a class="btn" href="https://www.instagram.com/verno.tips" target="_blank">Instagram</a>
+  </div>
+</section>
+
+<footer>
+© 2025 Capital Tracker · Gestión y análisis financiero
+</footer>
+
+<script>
+const texts=[
+"Únete al VIP y recibe picks diarios en Telegram.",
+"Pronósticos verificados y soporte 1 a 1.",
+"Pagos flexibles: PayPal, Mercado Pago, Inbursa.",
+"Recibe picks verificados y soporte directo."
+];
+let i=0,j=0,el=document.getElementById("typewriter");
+
+function type(){
+  if(j<texts[i].length){
+    el.textContent+=texts[i][j++];
+    setTimeout(type,45);
+  }else{
+    setTimeout(()=>{
+      el.textContent="";
+      j=0;i=(i+1)%texts.length;
+      type();
+    },1800);
+  }
+}
+type();
+</script>
+
+</body>
+</html>
